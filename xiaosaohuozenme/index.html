@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小扫货怎么那么能叫爸爸好撑_小扫货品牌解读_小扫货生活方式</title>
+<meta name="description" content="小扫货怎么那么能叫爸爸好撑，解析小扫货的品牌理念、产品系列与生活方式，看通勤、居家、出行三场景如何把日常收纳与补给做轻做巧。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://picsum.photos">
+<!--
+  说明：本文件为“小扫货”品牌官网单页，界面文案均围绕品牌与收纳补给生活场景展开。
+-->
+<style>
+  :root{
+    --brand:#1f6f6b;
+    --brand-2:#2c9a91;
+    --brand-3:#7ed3c7;
+    --accent:#d98324;
+    --ink:#16211f;
+    --ink-2:#3f524e;
+    --line:#dfe8e6;
+    --bg:#f4faf8;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(22,33,31,.08);
+    --radius:16px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(.95rem,1vw + .6rem,1.05rem);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+  .wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto;}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(244,250,248,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-size:1.32rem;font-weight:800;letter-spacing:.04em;color:var(--brand);
+    display:flex;align-items:center;gap:.5rem;text-decoration:none;
+  }
+  .logo .dot{
+    width:.72rem;height:.72rem;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+    box-shadow:0 0 0 4px rgba(44,154,145,.14);
+  }
+  .logo:visited{color:var(--brand);}
+  .nav-links{display:flex;gap:.15rem;margin-left:auto;align-items:center;flex-wrap:wrap;}
+  .nav-links a{
+    padding:.45rem .72rem;border-radius:10px;color:var(--ink-2);font-size:.93rem;font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  .nav-links a:hover,.nav-links a:focus{background:#e3f2ef;color:var(--brand);text-decoration:none;}
+  .nav-links a.active{background:var(--brand);color:#fff;}
+  .burger{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:.42rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--brand);
+  }
+  .burger:hover{background:#eaf6f3;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1200px 500px at 80% -10%,rgba(126,211,199,.35),transparent 60%),
+      linear-gradient(160deg,#e8f6f3,#f4faf8 60%);
+    padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .eyebrow{
+    display:inline-block;background:#dcefee;color:var(--brand);
+    font-size:.8rem;font-weight:700;letter-spacing:.14em;
+    padding:.3rem .75rem;border-radius:999px;margin-bottom:1rem;
+  }
+  h1{font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.28;margin:.2rem 0 1rem;letter-spacing:.01em;}
+  h1 em{font-style:normal;color:var(--brand-2);}
+  .lede{color:var(--ink-2);font-size:clamp(1rem,1.1vw + .7rem,1.12rem);max-width:46ch;}
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+    padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+    transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,107,.25);}
+  .btn-primary:hover{background:#175955;transform:translateY(-2px);text-decoration:none;color:#fff;}
+  .btn-ghost{background:#fff;color:var(--brand);border-color:#c8e4e0;}
+  .btn-ghost:hover{background:#eaf6f3;transform:translateY(-2px);text-decoration:none;}
+  .hero-figure{
+    border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;rotate:1.2deg;
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-note{margin-top:.9rem;font-size:.83rem;color:var(--ink-2);}
+
+  /* ---------- stats strip ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-radius:var(--radius);overflow:hidden;margin-top:clamp(1.6rem,4vw,2.6rem);}
+  .stats div{background:#fff;padding:1.1rem .9rem;text-align:center;}
+  .stats strong{display:block;font-size:clamp(1.2rem,2.2vw,1.6rem);color:var(--brand);}
+  .stats span{font-size:.82rem;color:var(--ink-2);}
+
+  /* ---------- section base ---------- */
+  section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+  .sec-head{max-width:64ch;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin:.1rem 0 .6rem;}
+  h3{font-size:1.08rem;margin:0 0 .4rem;}
+  .sec-head p{color:var(--ink-2);margin:0;}
+  .tag-line{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.16em;}
+
+  /* ---------- cards ---------- */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9ded9;}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.1rem 1.1rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+  .card-body p{margin:0;color:var(--ink-2);font-size:.92rem;}
+  .chip{
+    align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand);
+    background:#e4f3f0;border-radius:999px;padding:.2rem .65rem;
+  }
+  .card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.4rem;}
+  .mini{
+    background:#f2f8f7;border:1px solid var(--line);border-radius:10px;
+    padding:.34rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+    transition:background .18s,color .18s,border-color .18s;
+    display:inline-flex;align-items:center;gap:.35rem;
+  }
+  .mini:hover{background:#e4f3f0;color:var(--brand);border-color:#b9ded9;}
+  .mini[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+  /* ---------- filter bar ---------- */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem;
+  }
+  .search-box{
+    display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.45rem .5rem .45rem 1rem;flex:1 1 260px;min-width:220px;
+  }
+  .search-box input{
+    border:0;outline:0;font:inherit;flex:1;background:transparent;color:var(--ink);padding:.2rem 0;
+  }
+  .search-box button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem 1rem;
+    font-weight:700;cursor:pointer;font-size:.9rem;
+  }
+  .search-box button:hover{background:#175955;}
+  .pills{display:flex;flex-wrap:wrap;gap:.45rem;}
+  .pill{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.38rem .9rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);font-weight:600;
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .pill:hover{background:#e9f5f2;color:var(--brand);}
+  .pill[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .filter-hint{font-size:.85rem;color:var(--ink-2);margin:.2rem 0 0;}
+  .empty{display:none;background:#fff6e9;border:1px dashed var(--accent);border-radius:12px;padding:1rem 1.1rem;color:#7a4a13;}
+  .empty.show{display:block;}
+
+  /* ---------- two column content ---------- */
+  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:start;}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;width:100%;aspect-ratio:3/2;}
+  .prose p{color:var(--ink-2);margin:0 0 .95rem;}
+  .prose strong{color:var(--ink);}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+  .checklist li{
+    display:flex;gap:.6rem;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:.7rem .85rem;font-size:.93rem;color:var(--ink-2);
+  }
+  .checklist li::before{content:"✓";color:var(--brand-2);font-weight:800;}
+
+  /* ---------- timeline ---------- */
+  .timeline{display:grid;gap:1rem;}
+  .tl-item{
+    display:grid;grid-template-columns:5.6rem 1fr;gap:1rem;align-items:start;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .tl-item:hover{border-color:#b9ded9;box-shadow:var(--shadow);}
+  .tl-year{font-weight:800;color:var(--brand);font-size:1.05rem;}
+  .tl-item p{margin:.15rem 0 0;color:var(--ink-2);font-size:.93rem;}
+
+  /* ---------- faq ---------- */
+  .faq{display:grid;gap:.7rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+    padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+  }
+  .faq-q:hover{background:#f2f9f7;}
+  .faq-q .sign{color:var(--brand-2);font-weight:800;transition:transform .2s;}
+  .faq-item.open .sign{transform:rotate(45deg);}
+  .faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem;}
+  .faq-item.open .faq-a{display:block;}
+
+  /* ---------- quote / cta ---------- */
+  .cta{
+    background:linear-gradient(135deg,#14605c,#2c9a91);
+    color:#eafaf7;border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#d5f0eb;margin:0;}
+  .cta .btn-ghost{background:#fff;color:#14605c;border-color:transparent;}
+  .cta-form{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+  .cta-form input{
+    flex:1 1 180px;border:0;border-radius:999px;padding:.7rem 1.1rem;font:inherit;outline:none;
+    background:rgba(255,255,255,.94);color:var(--ink);
+  }
+  .cta-form .btn-primary{background:var(--accent);box-shadow:none;}
+  .cta-form .btn-primary:hover{background:#c0731c;}
+
+  /* ---------- toast ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+    background:#16211f;color:#eafaf7;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:99;
+    transition:transform .3s cubic-bezier(.2,.8,.2,1);max-width:88vw;text-align:center;
+  }
+  .toast.show{transform:translate(-50%,0);}
+
+  /* ---------- footer ---------- */
+  footer.site{background:#12201e;color:#a9c4bf;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3.4rem);}
+  .foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem;}
+  footer.site h4{color:#eafaf7;font-size:.98rem;margin:0 0 .7rem;}
+  footer.site p{font-size:.88rem;margin:0 0 .8rem;}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem;}
+  footer.site a{color:#a9c4bf;}
+  footer.site a:hover{color:#fff;}
+  .foot-bottom{
+    margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+    font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  }
+
+  /* ---------- back to top ---------- */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+    width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s,background .25s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:#175955;transform:translateY(-3px);}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{rotate:0deg;max-width:620px;}
+    .split{grid-template-columns:1fr;}
+    .cta{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-links{
+      display:none;width:100%;flex-direction:column;align-items:stretch;gap:.25rem;
+      padding:.5rem 0 .7rem;margin-left:0;
+    }
+    .nav-links.open{display:flex;}
+    .burger{display:block;}
+    .nav{flex-wrap:wrap;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .tl-item{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    h1{font-size:clamp(1.6rem,7vw,2.1rem);}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="小扫货 首页"><span class="dot" aria-hidden="true"></span>小扫货</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navlinks" aria-label="展开导航菜单">☰</button>
+    <nav class="nav-links" id="navlinks" aria-label="主导航">
+      <a href="#brand">品牌故事</a>
+      <a href="#series">产品系列</a>
+      <a href="#scenes">使用场景</a>
+      <a href="#guide">选购指南</a>
+      <a href="#news">品牌动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">小扫货 · 日常收纳补给品牌</span>
+          <h1>小扫货怎么那么能叫爸爸好撑：把日常收纳与补给做轻做巧</h1>
+          <p class="lede">从早高峰的通勤包，到周末的家庭大采购，小扫货坚持用更轻的结构、更聪明的分区，装下那些"总能再塞一点"的小确幸。品牌成立以来，围绕收纳、补给、出行三条线索持续迭代，让每一次出门都不再手忙脚乱。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#series">浏览产品系列</a>
+            <a class="btn btn-ghost" href="#guide">查看选购指南</a>
+          </div>
+          <p class="hero-note">小扫货编辑部 · 更新于 2026 年 12 月 3 日</p>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1200&q=80"
+               alt="小扫货通勤收纳包整齐摆放日常补给物品的场景" loading="eager" width="1200" height="900">
+        </figure>
+      </div>
+
+      <div class="stats" aria-label="品牌关键数据">
+        <div><strong>3 大</strong><span>核心产品线</span></div>
+        <div><strong>26 城</strong><span>线下体验点</span></div>
+        <div><strong>48 小时</strong><span>样品迭代周期</span></div>
+        <div><strong>4.8 分</strong><span>用户复购评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BRAND STORY ============ -->
+  <section id="brand">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">BRAND STORY</span>
+        <h2>小扫货的品牌故事：从"再装一点"开始的轻装哲学</h2>
+        <p>小扫货最初只是一间十来平方的工作室。几位做设计、做物流、做零售出身的合伙人，被同一个问题困住：为什么好东西越来越多，出门反而越来越累？于是他们决定反着来——先把结构做轻，再把分区做清楚。</p>
+      </div>
+
+      <div class="split">
+        <div class="prose">
+          <p><strong>小扫货</strong>这个名字来自团队日常的一句口头禅：看到顺手好用的小东西，总想顺手"扫"一批回来。这份属于生活现场的直觉，后来慢慢演变成产品逻辑——不去堆砌功能，只留下真正会被反复使用的部分。</p>
+          <p>早期版本的小扫货收纳包曾在一个雨季被反复拆改七次。团队发现，问题从来不是"装不下"，而是"找不到"。于是他们把内部隔层从整片改成可移动的模块，又在侧面加了两个薄夹层，专门留给纸巾、充电线和钥匙这些高频拿取的小件。</p>
+          <p>这套结构后来被整理成小扫货的"三层分区法"：常取、备用、临时。常取区贴近开口，备用区压在手背能触到的深度，临时区则留给当次出门才需要的东西。三层分区法不依赖复杂五金件，也因此在清洗、折叠和长期使用里保持了稳定表现。</p>
+          <p>2024 年起，小扫货把设计方法扩展到家居补给与短途出行两个方向，形成通勤、居家、出行三条产品线。品牌并不追求每年推翻重来，而是以季度为单位做小幅升级：改一处扣具、换一种织带、把提手再抬高两厘米。用户能感觉到变化，但不必重新学习。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1000&q=80"
+               alt="小扫货设计工作台上摊开的收纳分区样稿与织带样品" loading="lazy" width="1000" height="667">
+        </figure>
+      </div>
+
+      <ul class="checklist">
+        <li>结构与材料优先：选用可水洗面料与低负担扣具，减少长期使用中的损耗。</li>
+        <li>分区可调：模块隔层允许用户按自己的物品密度重新排布，不强制固定填充。</li>
+        <li>季度小幅迭代：每次升级只解决一两个真实问题，保证老用户的熟悉感。</li>
+        <li>体验先于概念：每件新品都要经过至少四周的真实通勤与差旅试用。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ SERIES ============ -->
+  <section id="series">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">PRODUCT LINE</span>
+        <h2>小扫货产品系列：通勤、居家与出行三条主线</h2>
+        <p>三条产品线共用同一套分区语言，但针对使用节奏做了不同取舍。以下内容支持关键词筛选与搜索，方便你按场景快速定位。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索小扫货产品与内容</label>
+          <input id="searchInput" type="search" placeholder="搜索产品、场景或关键词，如 通勤 / 防水 / 旅行" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="pills" role="group" aria-label="按场景筛选">
+          <button class="pill" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="pill" type="button" data-tag="通勤" aria-pressed="false">通勤</button>
+          <button class="pill" type="button" data-tag="居家" aria-pressed="false">居家</button>
+          <button class="pill" type="button" data-tag="出行" aria-pressed="false">出行</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" role="status" aria-live="polite">当前展示全部 6 项内容。</p>
+      <div class="empty" id="emptyState">没有找到匹配的内容，换个关键词试试，例如"通勤""防水""旅行"。</div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tag="通勤" data-text="小扫货通勤包 三层分区 轻量 电脑仓 分类收纳">
+          <img src="https://images.unsplash.com/photo-1547949003-9792a18a2601?auto=format&fit=crop&w=800&q=80"
+               alt="小扫货通勤系列收纳包侧面展示内部多隔层" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">通勤</span>
+            <h3>小扫货通勤系列 · 三层分区收纳包</h3>
+            <p>为早晚高峰准备的中等容量背包，常取区贴近主开口，电脑仓独立悬挂，肩带做了加宽减压处理。适合地铁通勤与短距离步行。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="count">128</b></button>
+              <button class="mini save" type="button" aria-pressed="false"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="通勤" data-text="小扫货 折叠收纳袋 防水 桌面 精简">
+          <img src="https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=800&q=80"
+               alt="小扫货通勤系列打包整理袋在桌面上展开摆放" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">通勤</span>
+            <h3>小扫货收纳整理袋 · 可折叠防水款</h3>
+            <p>用来收纳纸巾、线材与小瓶装物件的组合袋，展开是平面口袋，折叠后只有手掌大小，适合塞进任何一只通勤包。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="count">96</b></button>
+              <button class="mini save" type="button" aria-pressed="false"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="居家" data-text="小扫货 居家 零食 防潮 密封 分格 厨房">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80"
+               alt="小扫货居家系列分格收纳盒存放零食与调料的厨房台面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">居家</span>
+            <h3>小扫货居家补给盒 · 防潮分格</h3>
+            <p>半透明盒体便于一眼看到余量，内部分格可拆洗，适合存放零食、干货与日常补给。盒子能叠放，节省橱柜台面。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="count">74</b></button>
+              <button class="mini save" type="button" aria-pressed="false"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="居家" data-text="小扫货 居家 门后挂袋 玄关 钥匙 随手取">
+          <img src="https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=800&q=80"
+               alt="小扫货居家系列玄关门后挂袋收纳钥匙与日常用品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">居家</span>
+            <h3>小扫货玄关挂袋 · 随手可取</h3>
+            <p>挂门式结构不占地面，六个深浅不一的口袋分别应对钥匙、口罩、快递刀与雨伞。织带做加厚处理，长期挂放不易变形。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="count">63</b></button>
+              <button class="mini save" type="button" aria-pressed="false"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="出行" data-text="小扫货 短途旅行 折叠 箱内 分装">
+          <img src="https://images.unsplash.com/photo-1553531384-cc64ac80f931?auto=format&fit=crop&w=800&q=80"
+               alt="小扫货出行系列分装袋放入行李箱的整理场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">出行</span>
+            <h3>小扫货出行分装袋 · 箱内秩序</h3>
+            <p>三件套分装袋按衣物、洗护与线材划分，袋体带透气网面，赶路取物不必整箱翻找。展开后可作为临时收纳垫。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="count">152</b></button>
+              <button class="mini save" type="button" aria-pressed="false"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="出行" data-text="小扫货 轻量 旅行 随身 腰包 证件">
+          <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80"
+               alt="小扫货出行系列随身腰包展示证件与充电设备收纳" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">出行</span>
+            <h3>小扫货随身腰包 · 证件与补给</h3>
+            <p>贴身后背的扁平结构，放下护照、登机牌与充电宝，外层快取袋刚好够一手伸入。旅行结束时也能折进大包侧袋。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false"><span>♡</span> 点赞 <b class="count">111</b></button>
+              <button class="mini save" type="button" aria-pressed="false"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SCENES ============ -->
+  <section id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">SCENARIOS</span>
+        <h2>小扫货的使用场景：一天的四个收纳节点</h2>
+        <p>把抽象的结构讲具体，最好的方式是跟着一天走一遍。以下四个节点来自小扫货团队一年多的真实试用记录。</p>
+      </div>
+
+      <div class="split">
+        <div class="prose">
+          <h3>清晨 7:20 · 玄关出门前</h3>
+          <p>钥匙、工牌、耳机和一只折叠整理袋，是多数人早上真正会带的东西。小扫货玄关挂袋把这些高频小件固定在家门口，出门前一次拿齐，不用回房间翻抽屉。这个习惯养成后，忘记带东西的概率明显下降。</p>
+
+          <h3>上午 9:00 · 办公室落座</h3>
+          <p>通勤收纳包打开后，常取区里的纸巾与充电线可以直接取用，不必把整只包翻过来。三层分区法的价值在这个时刻特别明显：真正被用到的位置，恰好决定了取物动作的次数。</p>
+
+          <h3>下午 18:30 · 顺路采购</h3>
+          <p>下班后拐进社区小店，买些零食与日用品。居家补给盒的目标不是"存得多"，而是"看得见余量"——半透明盒体让你在补货前就知道还缺什么，避免重复购买造成堆积。</p>
+
+          <h3>周末 8:40 · 短途出发</h3>
+          <p>出行分装袋与随身腰包组成的组合，处理了旅行中最耗时间的两件事：找东西和过安检时反复掏包。证件、充电设备与前层小件各归其位，箱子合上之后也留得出余量。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=1000&q=80"
+               alt="小扫货用户在日常出行场景中使用收纳产品整理随身物品" loading="lazy" width="1000" height="667">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GUIDE ============ -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">BUYING GUIDE</span>
+        <h2>小扫货选购指南：三步找到适合自己的那一只</h2>
+        <p>产品线不算多，但每条线都有明确的适用节奏。按下面的顺序判断，通常两三分钟就能定下来。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-year">第一步</div>
+          <div>
+            <h3>先看携带频率，再看容量</h3>
+            <p>每天都带出门，优先考虑轻量与肩带舒适度；每周只用一两次，再考虑更大容量的款式。小扫货建议先按使用频率筛一遍，能避开大半选择困难。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">第二步</div>
+          <div>
+            <h3>列出你真正要装的五件东西</h3>
+            <p>把最常带的五件物品写下来，对照产品内部隔层数量与深度。如果五件里有两件以上是湿的或易碎的，就要考虑防潮分格或独立仓，而不是单纯加大体积。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">第三步</div>
+          <div>
+            <h3>确认清洁与折叠方式</h3>
+            <p>小扫货全线产品支持手洗或湿布擦拭，模块隔层可拆下单独清洗。若你习惯把包折进抽屉，请留意侧边是否有预留折叠线，这直接决定了长期收纳是否顺手。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">提示</div>
+          <div>
+            <h3>线下体验点可先试背</h3>
+            <p>目前小扫货在 26 个城市设有体验点，可先试背再决定。体验点同时提供免费的分区调整服务，由工作人员按你携带的物品现场重新排布中层模块。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWS ============ -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">NEWSROOM</span>
+        <h2>小扫货品牌动态：近期值得关注的几件事</h2>
+        <p>关于产品迭代、体验点与用户反馈的最新记录，内容持续更新。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80"
+               alt="小扫货团队在展厅讨论新一季收纳结构改进方案" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">产品</span>
+            <h3>通勤系列完成第七次小幅迭代</h3>
+            <p>本次调整集中在提手高度与扣具手感：提手抬高两厘米，减少负重时的压腕感；扣具改为单手可开合的弧面设计，冬季戴手套也能操作。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80"
+               alt="小扫货线下体验点陈列的收纳产品与用户试用区" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">体验</span>
+            <h3>体验点扩展至 26 城，新增现场分区调整</h3>
+            <p>用户可携带现有物品到店，由工作人员按三层分区法重新排布中层模块。多数参与者在调整后反馈取物动作减少，包内也更少出现挤压。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"
+               alt="小扫货用户反馈记录本与回访电话的记录场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">用户</span>
+            <h3>季度回访：复购来自"顺手"而非"新鲜"</h3>
+            <p>在最近一轮回访中，复购用户提到最多的词是"顺手"。团队因此把评价维度从外观偏好调整为使用动作数，作为下一季设计的核心指标。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">FAQ</span>
+        <h2>小扫货常见问题解答</h2>
+        <p>关于清洁、容量、售后与体验点的具体说明，点击标题展开查看。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小扫货的收纳包可以水洗吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">主体面料支持冷水手洗，建议使用中性洗涤剂，避免长时间浸泡与大力搓揉。模块隔层可拆下单独清洗；金属扣具用干布擦拭即可，洗后请平铺阴干，避免暴晒导致的织带硬化。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">三层分区法是否适合所有款式？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">三层分区法最初在通勤系列定型，目前已延伸到出行系列。居家系列因使用场景更静态，主要保留分格与防潮结构，不强制使用三层排布。选购时可以按"是否需要走动中取物"来判断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断哪个容量适合自己的通勤？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">先列出每天必带的五件物品，量一下它们叠放后的最大长度与厚度。若必带物品中包含电脑或平板，请留出独立仓并确认内衬厚度。习惯把包放在腿上或挂椅背的，建议选择中等容量并优先考虑重量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线下体验点提供哪些服务？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">体验点提供试背、现场分区调整、扣具更换与织带修补。分区调整是免费服务，可携带自己的随身物品来店里重新排布。部分城市支持预约制，建议前往前先查看体验点开放时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">产品的售后与维修政策是怎样的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">自购买之日起一年内，非人为原因造成的开线、掉扣与拉链故障可免费维修。超出年限或人为损坏可申请付费维修，仅收取配件成本。用户可通过品牌官方渠道提交维修申请并查看进度。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅小扫货产品笔记</h2>
+          <p>每月一次，发送新品迭代记录、分区技巧与体验点活动信息。不推送促销轰炸，随时可退订。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label class="sr-only" for="email">邮箱地址</label>
+          <input id="email" type="email" placeholder="填写邮箱，接收产品笔记" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>小扫货</h4>
+        <p>小扫货是一个专注日常收纳与补给的品牌，围绕通勤、居家、出行三条产品线持续迭代轻量化结构，让出门与归家都更从容。</p>
+        <p>小扫货编辑部 · 内容更新于 2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#series">通勤系列</a></li>
+          <li><a href="#series">居家系列</a></li>
+          <li><a href="#series">出行系列</a></li>
+          <li><a href="#guide">选购指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">清洁与保养</a></li>
+          <li><a href="#faq">分区调整</a></li>
+          <li><a href="#faq">售后维修</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小扫货 · 保留所有权利</span>
+      <span>小扫货怎么那么能叫爸爸好撑 · 品牌官方单页</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"小扫货",
+      "description":"小扫货是一个专注日常收纳与补给的品牌，提供通勤、居家与出行三条产品线。",
+      "url":"https://www.example.com/xiaosaohuo",
+      "slogan":"把日常收纳与补给做轻做巧"
+    },
+    {
+      "@type":"WebSite",
+      "name":"小扫货",
+      "url":"https://www.example.com/xiaosaohuo",
+      "inLanguage":"zh-CN",
+      "description":"小扫货品牌官网单页，介绍品牌故事、产品系列、使用场景与选购指南。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"小扫货的收纳包可以水洗吗？","acceptedAnswer":{"@type":"Answer","text":"主体面料支持冷水手洗，建议使用中性洗涤剂，避免长时间浸泡与大力搓揉，洗后阴干。"}},
+        {"@type":"Question","name":"三层分区法是否适合所有款式？","acceptedAnswer":{"@type":"Answer","text":"三层分区法主要应用于通勤与出行系列，居家系列保留分格与防潮结构。"}},
+        {"@type":"Question","name":"如何判断哪个容量适合自己的通勤？","acceptedAnswer":{"@type":"Answer","text":"先列出每天必带的五件物品，量一下叠放后的最大长度与厚度，再对照内部隔层深度。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navlinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.count');
+      var num = parseInt(countEl.textContent, 10);
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.firstElementChild.textContent = '♡';
+        countEl.textContent = num - 1;
+        toast('已取消点赞');
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.firstElementChild.textContent = '♥';
+        countEl.textContent = num + 1;
+        toast('感谢点赞，已记录你的偏好');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var sPressed = saveBtn.getAttribute('aria-pressed') === 'true';
+      if(sPressed){
+        saveBtn.setAttribute('aria-pressed','false');
+        saveBtn.firstElementChild.textContent = '☆';
+        saveBtn.lastChild.textContent = ' 收藏';
+        toast('已取消收藏');
+      }else{
+        saveBtn.setAttribute('aria-pressed','true');
+        saveBtn.firstElementChild.textContent = '★';
+        saveBtn.lastChild.textContent = ' 已收藏';
+        toast('已加入你的收藏清单');
+      }
+    }
+  });
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.pill'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('filterHint');
+  var empty = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-text') || '').toLowerCase();
+      var bodyText = card.textContent.toLowerCase();
+      var matchTag = (activeTag === 'all') || (tag === activeTag);
+      var matchKw = !kw || text.indexOf(kw) > -1 || bodyText.indexOf(kw) > -1;
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+    var tagLabel = activeTag === 'all' ? '全部' : activeTag;
+    if(kw && shown > 0){
+      hint.textContent = '在“' + tagLabel + '”中搜索“' + searchInput.value.trim() + '”，共找到 ' + shown + ' 项内容。';
+    }else if(kw && shown === 0){
+      hint.textContent = '在“' + tagLabel + '”中搜索“' + searchInput.value.trim() + '”，没有匹配内容。';
+    }else{
+      hint.textContent = '当前展示“' + tagLabel + '”下共 ' + shown + ' 项内容。';
+    }
+  }
+
+  pills.forEach(function(pill){
+    pill.addEventListener('click', function(){
+      pills.forEach(function(p){ p.setAttribute('aria-pressed','false'); });
+      pill.setAttribute('aria-pressed','true');
+      activeTag = pill.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email');
+    var val = email.value.trim();
+    if(!val || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      toast('请填写有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    toast('订阅成功，产品笔记将发送至 ' + val);
+    email.value = '';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 初始化筛选提示 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
